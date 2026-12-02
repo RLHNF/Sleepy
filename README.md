@@ -3,8 +3,8 @@
 - One of my BIGGEST goals is to learn gray hat hacking to benefit my school.
 - My interests are Technology, security, and independence.
 ---
-## How to Reach out to me
-Email: RLHNF@proton.me
+## How to Reach out
+- Email: RLHNF@proton.me
 ---
 ## other things
 - Some hobbies of mine are Music, urban exploration, and finding vulnerabilities.
